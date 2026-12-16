@@ -1,0 +1,16 @@
+{
+  "author": "Abdullah Khan",
+  "description": "Demo: sync fake WooCommerce orders to fake CRM payloads with idempotency keys and retry classification. No external dependencies, no real API calls.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "woocommerce-order-sync-demo",
+  "scripts": {
+    "demo": "node examples/run-demo.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
